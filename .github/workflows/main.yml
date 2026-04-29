@@ -1,0 +1,7 @@
+name: Generate Key
+on: workflow_dispatch
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - run: openssl genrsa 2048
